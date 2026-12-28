@@ -1,0 +1,29 @@
+
+> bookly-demo@1.0.0 test
+> node verify.js
+
+Chromium 133.0.6943.0
+01 catalogue PASS
+02 search PASS
+03 combined filters PASS
+04 reset PASS
+05 retained selection PASS
+06 repeated addition PASS
+07 mobile cart PASS
+08 removal PASS
+09 reload PASS
+10 invalid input PASS
+11 quantity PASS
+12 empty cart PASS
+13 mobile catalogue PASS
+14 mismatch PASS
+15 email PASS
+16 valid form PASS
+17 bad storage PASS
+18 loading error PASS
+19 remove immediately after edit PASS
+20 ascending price PASS
+21 descending price PASS
+22 details PASS
+23 saved wishlist PASS
+24 independent wishlist PASS

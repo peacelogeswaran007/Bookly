@@ -1,0 +1,130 @@
+[
+  {
+    "id": "B01",
+    "title": "JavaScript Basics",
+    "author": "A. Kumar",
+    "category": "Programming",
+    "price": 350,
+    "description": "Explore variables, functions and browser events by building a pocket calculator."
+  },
+  {
+    "id": "B02",
+    "title": "Database Essentials",
+    "author": "N. Ravi",
+    "category": "Databases",
+    "price": 400,
+    "description": "Design tables, connect records with keys and write queries for a small library."
+  },
+  {
+    "id": "B03",
+    "title": "JavaScript Projects",
+    "author": "P. Devi",
+    "category": "Programming",
+    "price": 500,
+    "description": "Build a reading tracker and a quiz using the DOM, events and local storage."
+  },
+  {
+    "id": "B04",
+    "title": "Design for Screens",
+    "author": "M. Sen",
+    "category": "Design",
+    "price": 420,
+    "description": "Turn a rough sketch into a responsive layout using spacing, hierarchy and grids."
+  },
+  {
+    "id": "B05",
+    "title": "Computer Networks",
+    "author": "K. Arun",
+    "category": "Networking",
+    "price": 460,
+    "description": "Follow a request through a home router, a DNS lookup and a web server."
+  },
+  {
+    "id": "B06",
+    "title": "SQL Workshop",
+    "author": "R. Priya",
+    "category": "Databases",
+    "price": 290,
+    "description": "Learn joins and grouping through exercises on a fictional shop database."
+  },
+  {
+    "id": "B07",
+    "title": "React in Practice",
+    "author": "S. Meera",
+    "category": "Programming",
+    "price": 530,
+    "description": "Build a searchable catalogue with components, props and state."
+  },
+  {
+    "id": "B08",
+    "title": "Cloud Foundations",
+    "author": "V. Kumar",
+    "category": "Cloud",
+    "price": 390,
+    "description": "Compare compute, storage and networking options for a student project."
+  },
+  {
+    "id": "B09",
+    "title": "The CSS Handbook",
+    "author": "D. Raj",
+    "category": "Design",
+    "price": 320,
+    "description": "Explore flexible layouts and responsive typography with practical examples."
+  },
+  {
+    "id": "B10",
+    "title": "Data Structures",
+    "author": "L. Nair",
+    "category": "Programming",
+    "price": 480,
+    "description": "Choose between stacks, queues, trees and graphs for everyday tasks."
+  },
+  {
+    "id": "B11",
+    "title": "Routing Basics",
+    "author": "P. Anand",
+    "category": "Networking",
+    "price": 310,
+    "description": "Read routing tables and trace how packets move between networks."
+  },
+  {
+    "id": "B12",
+    "title": "MongoDB Models",
+    "author": "T. Kavi",
+    "category": "Databases",
+    "price": 490,
+    "description": "Model products, customers and orders with documents and references."
+  },
+  {
+    "id": "B13",
+    "title": "Node.js Essentials",
+    "author": "R. Riya",
+    "category": "Programming",
+    "price": 450,
+    "description": "Serve a static website and build a small JSON API with Node.js."
+  },
+  {
+    "id": "B14",
+    "title": "Accessible Web",
+    "author": "A. Devi",
+    "category": "Design",
+    "price": 270,
+    "description": "Make forms and menus usable with keyboards and assistive technology."
+  },
+  {
+    "id": "B15",
+    "title": "Cloud Economics",
+    "author": "S. Arul",
+    "category": "Cloud",
+    "price": 560,
+    "description": "Estimate the monthly cost of hosting a web application and compare deployment choices."
+  },
+  {
+    "id": "B16",
+    "title": "Git for Teams",
+    "author": "N. Ram",
+    "category": "Programming",
+    "price": 240,
+    "description": "Track changes, review contributions and resolve a merge conflict in a small team."
+  }
+]
