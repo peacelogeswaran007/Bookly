@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="./shop/">
+<title>Bookly • Online Bookstore</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>Bookly<span>.</span></strong><nav><button data-view="books">Books</button><button data-view="saved">Wishlist (0)</button><button data-view="account">Account</button><button data-view="basket">Cart (0)</button></nav></header>
+<main>
+<p id="notice" role="status"></p><p id="storage" role="status"></p>
+<section id="books"><div class="hero"><div><small>THE STUDY SHELF</small><h1>Find your next read<span>.</span></h1><p>Explore computing, cloud and design, one book at a time.</p></div><div class="stack" aria-hidden="true"><i>DESIGN</i><i>PROGRAMMING</i><i>NETWORKS</i></div></div>
+<div class="tools"><input type="search" placeholder="Search by title" aria-label="Search by title" id="query"><select id="category" aria-label="Category"><option value="">All categories</option><option>Programming</option><option>Databases</option><option>Cloud</option><option>Design</option><option>Networking</option></select><select id="order" aria-label="Sort by price"><option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select><button id="clear">Clear filters</button></div>
+<p id="result" role="status"></p><div id="grid"></div></section>
+<section hidden id="saved"><small>YOUR BOOKMARKS</small><h1>Wishlist</h1><div id="wishes"></div><button data-view="books">Browse books</button></section><dialog id="details" aria-labelledby="detailTitle"><button id="close" aria-label="Close details">×</button><div id="inside"></div></dialog><section hidden id="basket"><small>YOUR SELECTION</small><h1>Shopping cart</h1><div id="rows"></div><h2 id="sum"></h2><button data-view="books">Continue browsing</button></section>
+<section hidden id="account"><small>FORM DEMONSTRATION</small><h1>Account forms</h1><p>Practice only. Use fictional details. No account is created and no form data is sent.</p>
+<form novalidate><label>Email<input type="email" required placeholder="name@example.com"></label><label>Password<input type="password" required autocomplete="off"></label><label id="repeat">Confirm password<input type="password" required autocomplete="off"></label>
+<p id="message" role="alert"></p><button class="primary">Check registration</button> <button type="button" id="toggle">Switch to login</button></form></section>
+</main><script src="app.js"></script></html>
