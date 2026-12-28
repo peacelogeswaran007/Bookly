@@ -1,6 +1,6 @@
 # Bookly
 
-[Open the live bookstore](https://bookly.tastycreek65536.chatgpt.site/)
+[Open the live bookstore](https://peacelogeswaran007.github.io/Bookly/)
 
 Bookly is a responsive bookstore demo built with HTML, CSS and JavaScript. Search the catalogue by title, filter by category, sort by price and open a book to read its description. Save books to a wishlist or adjust quantities in the cart to see the subtotal in rupees.
 
